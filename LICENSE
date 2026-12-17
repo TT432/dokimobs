@@ -1,6 +1,30 @@
+DokiMobs Dual-Licensing Notice
+==============================
+
+This repository separates the licenses for source code and art/visual assets:
+
+- Source Code (MIT License, full text below):
+  Applies to all Java source code (`src/main/java/**`), build scripts
+  (`build.gradle`, `stonecutter.gradle`, `settings.gradle`, `gradle.properties`,
+  `stonecutter.properties.toml`), templates (`src/main/templates/**`), mixin
+  configurations, data packs/recipes (`src/main/resources/data/**`), and
+  localization files (`src/main/resources/assets/dokimobs/lang/**`).
+
+- Art & Visual Assets (CC BY-SA 4.0, see `LICENSE-ASSETS`):
+  Applies to all 3D models, Blockbench projects, packaged cosmetic packs,
+  textures, animations, materials, visual entity/item definitions, and icons,
+  including `src/main/resources/pack.png` and visual assets under
+  `src/main/resources/assets/dokimobs/**` (`bbmodels/**`, `dokimobs/cospack/**`,
+  `textures/**`, `animations/**`, `models/**`, `items/**`, `eyelib/**`).
+  These art assets are NOT licensed under the MIT License; they are licensed
+  under the Creative Commons Attribution-ShareAlike 4.0 International License
+  (CC BY-SA 4.0). See `LICENSE-ASSETS` for the full license text.
+
+-----------------------------------------------------------------------
+
 The MIT License (MIT)
 
-Copyright (c) 2023 
+Copyright (c) 2023-2026 TT432
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
